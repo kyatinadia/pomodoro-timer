@@ -1,0 +1,51 @@
+.controls-container {
+    display: flex;
+    justify-content: center;
+    gap: 1rem;
+    margin-top: 2rem;
+}
+
+.control-btn {
+    padding: 1rem 2rem;
+    font-size: 1.2rem;
+    border-radius: 1rem;
+    background-color: #f0f0f0;
+    color: #333;
+    font-weight: 600;
+}
+
+.control-btn:hover {
+    transform: translateY(-2px);
+    background-color: #e0e0e0;
+}
+
+.control-btn:active {
+    transform: translateY(0);
+}
+
+.start-btn {
+    background-color: var(--accent-color);
+    color: white;
+}
+
+.start-btn:hover {
+    background-color: var(--accent-color);
+    /* Need to darken slightly, handled by opacity usually or calc */
+    filter: brightness(0.9);
+}
+
+.pause-btn {
+    background-color: var(--accent-color);
+    color: white;
+    filter: brightness(0.9);
+}
+
+.reset-btn {
+    background-color: transparent;
+    color: #999;
+}
+
+.reset-btn:hover {
+    background-color: rgba(0, 0, 0, 0.05);
+    color: #666;
+}
